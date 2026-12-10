@@ -142,4 +142,3 @@ lab7/
 └── routes/
     └── comments.js        # Express-маршруты для /api/comments
 ```
-```
